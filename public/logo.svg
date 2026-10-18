@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <circle cx="100" cy="100" r="96" stroke="#1C1815" stroke-width="3"/>
+  <path d="M60 140 C69 108 78 56 100 56 C122 56 131 108 140 140" stroke="#D98E30" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <circle cx="100" cy="62" r="10" fill="#A3341E"/>
+  <circle cx="73" cy="134" r="7" fill="#5C6E4F"/>
+  <circle cx="127" cy="134" r="7" fill="#6B4226"/>
+  <text x="100" y="182" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1C1815" letter-spacing="6">MAJESTIC ESSENCE</text>
+</svg>

@@ -1,0 +1,131 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    screens: {
+      sm: "640px",
+      md: "768px",
+      lg: "1024px",
+      xl: "1280px",
+      "2xl": "1536px",
+    },
+    extend: {
+      colors: {
+        canvas: {
+          DEFAULT: "#F7F2EA",
+          dark: "#161311",
+        },
+        turmeric: {
+          DEFAULT: "#D98E30",
+          50: "#FDF6EC",
+          100: "#FAE9CD",
+          200: "#F5D29B",
+          300: "#EFBC68",
+          400: "#E4A549",
+          500: "#D98E30",
+          600: "#B8701F",
+          700: "#8D5318",
+          800: "#633A13",
+          900: "#3F240D",
+        },
+        paprika: {
+          DEFAULT: "#A3341E",
+          50: "#FBF0EC",
+          100: "#F4D5CD",
+          200: "#E9A699",
+          300: "#DD7864",
+          400: "#D04E39",
+          500: "#A3341E",
+          600: "#802717",
+          700: "#5E1B10",
+          800: "#3F120A",
+          900: "#220906",
+        },
+        cardamom: {
+          DEFAULT: "#5C6E4F",
+          50: "#F2F5EF",
+          100: "#DCE5D6",
+          200: "#B9CBAE",
+          300: "#96B085",
+          400: "#769167",
+          500: "#5C6E4F",
+          600: "#48563D",
+          700: "#36402D",
+          800: "#252B1F",
+          900: "#151811",
+        },
+        cinnamon: {
+          DEFAULT: "#6B4226",
+          50: "#F5EEE7",
+          100: "#E8D5C3",
+          200: "#D1AC89",
+          300: "#BA8250",
+          400: "#9D6338",
+          500: "#6B4226",
+          600: "#54331E",
+          700: "#3D2515",
+          800: "#28180D",
+          900: "#150B07",
+        },
+        ink: {
+          DEFAULT: "#1C1815",
+          soft: "#3A332E",
+          muted: "#6B625C",
+        },
+      },
+      fontFamily: {
+        display: ["Fraunces", "Georgia", "serif"],
+        sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+        condensed: ["Archivo", "ui-sans-serif", "system-ui", "sans-serif"],
+      },
+      fontSize: {
+        "fluid-hero": "clamp(2.5rem, 6vw, 5.5rem)",
+        "fluid-h1": "clamp(2rem, 4.5vw, 4rem)",
+        "fluid-h2": "clamp(1.5rem, 3.5vw, 3rem)",
+        "fluid-h3": "clamp(1.25rem, 2.5vw, 2rem)",
+        "fluid-lead": "clamp(1rem, 1.5vw, 1.25rem)",
+      },
+      letterSpacing: {
+        widest: "0.2em",
+      },
+      spacing: {
+        "18": "4.5rem",
+        "22": "5.5rem",
+        "88": "22rem",
+        "128": "32rem",
+        "144": "36rem",
+      },
+      maxWidth: {
+        "8xl": "88rem",
+      },
+      transitionTimingFunction: {
+        "out-expo": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "in-out-expo": "cubic-bezier(0.87, 0, 0.13, 1)",
+      },
+      transitionDuration: {
+        "600": "600ms",
+        "800": "800ms",
+        "900": "900ms",
+      },
+      animation: {
+        "marquee": "marquee 25s linear infinite",
+        "shimmer": "shimmer 2s linear infinite",
+      },
+      keyframes: {
+        marquee: {
+          "0%": { transform: "translateX(0%)" },
+          "100%": { transform: "translateX(-50%)" },
+        },
+        shimmer: {
+          "0%": { backgroundPosition: "-200% 0" },
+          "100%": { backgroundPosition: "200% 0" },
+        },
+      },
+    },
+  },
+  plugins: [],
+};
